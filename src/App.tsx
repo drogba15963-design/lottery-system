@@ -37,8 +37,10 @@ const TabButton = styled.button<{ isActive: boolean }>`
     background-color: ${props => props.isActive ? '#1976D2' : '#f5f5f5'};
   }
 `;
-
-const TabContent = styled.div`
+interface TabContentProps {
+  isActive: boolean;
+}
+const TabContent = styled.div<TabContentProps>`
   display: ${props => props.isActive ? 'block' : 'none'};
 `;
 
